@@ -553,7 +553,7 @@ renderHours();
 
 // ---------------- reservas ----------------
 function buildHoraOptions(){
-  const sel = document.getElementById('rHora');
+  const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xeebwwzd';
   const slots = ['7:30'];
   for(let h=8; h<19; h++){ slots.push(h+':00'); slots.push(h+':30'); }
   slots.push('19:00');
